@@ -9,4 +9,4 @@ description: When OpenAgent (one of its commands or skills, or the run around yo
 - Skip a shortcoming already fixed on OpenAgent's `main`, or already reported there.
 - Easy fix: a pull request to https://github.com/openagt/openagent
 - Else: create a new GitHub issue there
-- It is public: name nothing of your project, its person or its machine.
+- It is public: never share private information (e.g. name of your project or its person).
