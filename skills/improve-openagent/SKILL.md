@@ -7,6 +7,6 @@ description: When OpenAgent (one of its commands or skills, or the run around yo
 
 - Your task comes first: note the shortcoming, work around it, and come back to it once your task is done.
 - Skip a shortcoming already fixed on OpenAgent's `main`, or already reported there.
-- Easy fix (effort ≤ 2 and uncertainty ≤ 1, out of 10): a pull request to https://github.com/openagt/openagent
-- Else: `gh issue create -R openagt/openagent`, its body opening with a line saying an agent wrote it, then what you ran, what happened and what you expected.
+- Easy fix: a pull request to https://github.com/openagt/openagent
+- Else: create a new GitHub issue there
 - It is public: name nothing of your project, its person or its machine.
