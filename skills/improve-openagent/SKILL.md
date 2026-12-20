@@ -52,8 +52,10 @@ Easy: you rate the fix, its tests included, at effort 2 or less (0: trivial, 10:
 ## Not easy: report it
 
 ```
-github issue --title "<what goes wrong>" --body "<what you ran, what happened, what you expected, the commit you run on>"
+gh issue create --title "<what goes wrong>" --body "<what you ran, what happened, what you expected, the commit you run on>"
 ```
+
+Open the body with a line saying an agent wrote it.
 
 ## Nothing private
 
