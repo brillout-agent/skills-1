@@ -13,7 +13,7 @@ How uncertain a piece of work is, rated from 0 to 10: what decides whether a per
 - **What counts:** *significant* alternatives, the ones a reviewer would want to weigh in on. Not variability like syntax or naming.
 - **A choice stays open** until someone with write access to the project settles it. That holds for a choice the request, an issue or a plan names, and for one you had to make. Doing the recommended option doesn't settle it.
 - **Rate it yourself.** A ticket, a plan or a tracker may hold a rating of its own. It may differ from yours, and that's fine: yours is what this skill acts on.
-- **A rating changes** whenever what you know changes, your own second thoughts included. Its list says why it stands where it does.
+- **A rating changes** whenever what you know changes, your own second thoughts included. When it changes, update the bullets under it (see [Saying it](#saying-it)), so they explain the new value.
 
 ## Saying it
 
@@ -36,9 +36,7 @@ How uncertain a piece of work is, rated from 0 to 10: what decides whether a per
 - <what surprised you, or what you could not try>: <why it stays uncertain>
 ```
 
-In both lists:
-- Each choice with significant alternatives is a bullet, with its options under it, so a reader can answer with another option. List every option worth weighing, the recommended or taken one first.
-- With nothing uncertain left, one bullet says why.
+In both lists, each choice with significant alternatives is a bullet, with its options under it, so a reader can answer with another option. List every option worth weighing, the recommended or taken one first.
 
 ## Opening and merging on your own
 
