@@ -17,7 +17,7 @@ You rate the uncertainty of a piece of work twice:
   - Agreeing to the recommended option settles it. Asking to merge a pull request as it is settles every choice it made.
   - Doing the recommended option yourself doesn't settle it.
   - Write who settled it, and where, into the plan or the pull request's body.
-- **Write access:** `gh api repos/<owner>/<repo>/collaborators/<login>/permission --jq .permission` says `admin` or `write`.
+- **Write access:** for GitHub, you can use `gh api repos/<owner>/<repo>/collaborators/<login>/permission --jq .permission`: it says `admin` or `write`.
 - **Rate it yourself.** A ticket, a plan or a tracker may hold a rating of its own. It may differ from yours, and that's fine: yours is what this skill acts on.
 - **A rating changes** whenever what you know changes: someone settles a choice, or you have second thoughts. When it changes, update the bullets under it (see [Saying it](#saying-it)), so they explain the new value, and act on the new value as the sections below say.
 
@@ -39,7 +39,7 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
 ## Working on it autonomously
 
 When you rate a plan nobody asked you to work on yet (you answer an issue or plan a ticket):
-- **Its uncertainty is 2 or less:** work on it autonomously, without waiting for anyone's go. Where you answer (on the issue), say that you work on it.
+- **Its uncertainty is 2 or less:** work on it autonomously, without waiting for anyone's go. Where you answer (e.g. on the issue), say that you work on it.
 - **Above 2:** leave it for a person to decide.
 
 Work on nothing that someone else works on already, that is in review, whose plan is outdated, or that waits on something outside the work.
