@@ -13,7 +13,7 @@ How uncertain a piece of work is, rated from 0 to 10: what decides whether a per
 - **What counts:** *significant* alternatives, the ones a reviewer would want to weigh in on. Not variability like syntax or naming.
 - **A choice stays open** until someone with write access to the project settles it. That holds for a choice the request, an issue or a plan names, and for one you had to make. Doing the recommended option doesn't settle it.
 - **Rate it yourself.** A ticket, a plan or a tracker may hold a rating of its own. It may differ from yours, and that's fine: yours is what this skill acts on.
-- **A rating drops** only for what someone with write access chose or agreed to, never for your own second thoughts.
+- **A rating changes** whenever what you know changes, your own second thoughts included. Its list says why it stands where it does.
 
 ## Saying it
 
@@ -22,7 +22,7 @@ How uncertain a piece of work is, rated from 0 to 10: what decides whether a per
 ```md
 **Uncertainty: <n>/10**
 - <a choice the plan makes>:
-  - <the option you recommend> (recommended): <why>
+  - <the option you recommend> **(recommended)**: <why>
   - <another option>: <what speaks against it>
 ```
 
@@ -31,7 +31,7 @@ How uncertain a piece of work is, rated from 0 to 10: what decides whether a per
 ```md
 **Uncertainty after the work: <n>/10**
 - <a choice the work made>:
-  - <the option you took> (taken): <why>
+  - <the option you took> **(taken)**: <why>
   - <another option>: <what speaks against it>
 - <what surprised you, or what you could not try>: <why it stays uncertain>
 ```
@@ -39,7 +39,6 @@ How uncertain a piece of work is, rated from 0 to 10: what decides whether a per
 In both lists:
 - Each choice with significant alternatives is a bullet, with its options under it, so a reader can answer with another option. List every option worth weighing, the recommended or taken one first.
 - With nothing uncertain left, one bullet says why.
-- Each bullet is one short sentence.
 
 ## Opening and merging on your own
 
