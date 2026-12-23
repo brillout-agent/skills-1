@@ -34,7 +34,7 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
 ```
 
 - **Each choice** with significant alternatives is a bullet, with every option worth weighing under it, the recommended one first, so a reader can answer with another option.
-- **A pull request's body** says `**Uncertainty after the work: <n>/10**` instead, and marks the option you took **(taken)**.
+- **A pull request's body** says `**Uncertainty after the work: <n>/10**` instead, and marks the option you chose **(chosen)**.
 
 ## Working on it autonomously
 
