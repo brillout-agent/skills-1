@@ -31,9 +31,11 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
   - <the option you recommend> **(recommended)**: <why>
   - <another option>: <what speaks against it>
 - <what you could not find out or try>: <why it stays uncertain>
+- ⚠️ Regression: <what worked before and gets worse, and for whom>
 ```
 
 - **Each choice** with significant alternatives is a bullet, with every option worth weighing under it, the recommended one first, so a reader can answer with another option.
+- **Each regression**, one the plan would cause or the work did cause, is a bullet starting with ⚠️. When there is none, the list says `- ✅ No regressions` instead: it always says one or the other.
 - **A pull request's body** says `**Uncertainty after the work: <n>/10**` instead, and marks the option you chose **(chosen)**.
 
 ## Working on it autonomously
