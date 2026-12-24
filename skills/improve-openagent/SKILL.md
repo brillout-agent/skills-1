@@ -6,4 +6,5 @@ description: Whenever OpenAgent gets in your way (e.g. you stumble upon an OpenA
 - Your task comes first: note the shortcoming, work around it, and come back to it once your task is done.
 - Easy fix: open a [PR](https://github.com/openagt/openagent/pulls)
 - Else: [report it](https://github.com/openagt/openagent/issues)
+- Say in it why you opened it: what you were doing when OpenAgent got in your way.
 - It is public: never share private information (e.g. name of your project or its person).
