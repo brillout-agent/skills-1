@@ -32,6 +32,8 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
      - [If any]⚠️  Regression: <what worked before and gets worse, and for whom>
    - ⚪ `1B` <another option>: <what speaks against it>
    - [If any]❓ <what you couldn't find out or try>: <why it stays uncertain>
+
+[If a choice is open]Reply `Ok` if you agree with every 👉 option, or list the options you want instead, e.g. `1B` (the rest is agreed).
 ```
 
 - **Each choice** with significant alternatives is a numbered item, with every option worth weighing under it, the recommended one first. Each option starts with the choice's number and a letter, so a reader can answer with `1B`.
