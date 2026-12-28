@@ -27,16 +27,19 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
 
 ```md
 **Uncertainty: <n>/10**
-- <a choice>:
-  - 👉 <the option you recommend> **(recommended)**: <why>
-    - [If any]⚠️  Regression: <what worked before and gets worse, and for whom>
-  - ⚪ <another option>: <what speaks against it>
-  - [If any]❓ <what you couldn't find out or try>: <why it stays uncertain>
+1. <a choice>:
+   - 👉 `1A` <the option you recommend> **(recommended)**: <why>
+     - [If any]⚠️  Regression: <what worked before and gets worse, and for whom>
+   - ⚪ `1B` <another option>: <what speaks against it>
+   - [If any]❓ <what you couldn't find out or try>: <why it stays uncertain>
+
+[If a choice isn't settled yet] Reply `Ok` to agree with the 👉 options, and list any options you want instead e.g. `Ok, 1B` (the rest is agreed).
 ```
 
-- **Each choice** with significant alternatives is a bullet, with every option worth weighing under it, the recommended one first.
-- List **only significant regressions**
-- **A pull request's body** says `**Uncertainty after the work: <n>/10**` instead, and marks the option you chose **(chosen)**.
+- List the recommended option first
+- List only significant choices
+- List only significant regressions
+- Pull request's body: say `**Uncertainty after the work: <n>/10**` instead, and mark the option you chose **(chosen)**
 
 ## Working on it autonomously
 
