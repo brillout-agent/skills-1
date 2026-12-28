@@ -36,9 +36,10 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
 [If a choice isn't settled yet] Reply `Ok` if you agree with every 👉 option, or list the options you want instead, e.g. `1B` (the rest is agreed).
 ```
 
-- **Each choice** with significant alternatives is a numbered item, with every option worth weighing under it, the recommended one first. Each option starts with the choice's number and a letter, so a reader can answer with `1B`.
-- List **only significant regressions**
-- **A pull request's body** says `**Uncertainty after the work: <n>/10**` instead, and marks the option you chose **(chosen)**.
+- The recommended one first
+- List only significant choices
+- List only significant regressions
+- Pull request's body: say `**Uncertainty after the work: <n>/10**` instead, and mark the option you chose **(chosen)**
 
 ## Working on it autonomously
 
