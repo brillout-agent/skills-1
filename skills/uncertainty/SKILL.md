@@ -36,7 +36,7 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
 [If a choice isn't settled yet] Reply `Ok` to agree with the 👉 options, and list the options you want instead e.g. `Ok, 1B` (the rest is agreed).
 ```
 
-- The recommended one first
+- List the recommended option first
 - List only significant choices
 - List only significant regressions
 - Pull request's body: say `**Uncertainty after the work: <n>/10**` instead, and mark the option you chose **(chosen)**
