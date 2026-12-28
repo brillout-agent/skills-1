@@ -33,7 +33,7 @@ A plan you write or post, and a pull request's body, say the uncertainty with it
    - ⚪ `1B` <another option>: <what speaks against it>
    - [If any]❓ <what you couldn't find out or try>: <why it stays uncertain>
 
-[If a choice isn't settled yet, even if the work has started or is done] Reply `Ok` to agree with the 👉 options, and list any options you want instead e.g. `Ok, 1B` (the rest is agreed).
+[Unless a person settled every choice] Reply `Ok` to agree with the 👉 options, and list any options you want instead e.g. `Ok, 1B` (the rest is agreed).
 ```
 
 - List the recommended option first
